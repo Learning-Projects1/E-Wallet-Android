@@ -11,7 +11,7 @@ import java.util.concurrent.TimeUnit
 
 object RetrofitClient {
 
-    var BaseUrl = "https://e-wallet-app-pk.herokuapp.com/"
+    var BaseUrl = "https://e-wallet-backend-j1ec.onrender.com/api/"
 
     var  logging : HttpLoggingInterceptor = HttpLoggingInterceptor()
         .setLevel(HttpLoggingInterceptor.Level.BODY)

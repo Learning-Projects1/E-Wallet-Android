@@ -2,7 +2,7 @@ package com.hashpk.ewallet.models.apiRequestModels
 import com.google.gson.annotations.SerializedName
 
 class UserSignUpRequestModel (
-    @SerializedName("phone") var phone : String ?= null,
+    @SerializedName("phoneNumber") var phone : String ?= null,
 
     @SerializedName("cnic") var cnic : String ?= null,
 
