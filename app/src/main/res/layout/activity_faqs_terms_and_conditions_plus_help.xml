@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.settingsActivities.FAQsTermsAndConditionsPlusHelpActivity">
+
+
+    <ImageView
+        android:id="@+id/buttonBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/back_arrow_black_icon" />
+
+    <TextView
+        android:id="@+id/tvActivityHeading"
+        style="@style/black_text_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Heading"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/buttonBack"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/buttonBack" />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/faqsLayout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="24dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonBack">
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="24dp"
+            android:scrollbars="none"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/black_text_style"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Question :" />
+
+                <TextView
+                    style="@style/grey_600_text_style"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Does E Wallet is secure for payments?" />
+
+                <TextView
+                    style="@style/black_text_style"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Answer :" />
+
+                <TextView
+                    style="@style/grey_600_text_style"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="When you provide mobile financial services, security comes first. Money transactions have to be safe and secure from end to end.
+
+Mobile wallets can be secured with plenty of robust technologies, such as tokenization, passwords, biometrics, security questions, point-to-point encryption, out-of-band authentication, and one-time password (OTP) via SMS.
+
+Despite the fact that digital wallets are more secure than credit cards, security concerns remain the main obstacle to wallet adoption by consumers.
+
+This is why you need to provide your customers with an m-wallet app that is packed with powerful security capabilities." />
+
+
+                <TextView
+                    style="@style/black_text_style"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="Question :" />
+
+                <TextView
+                    style="@style/grey_600_text_style"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Does E Wallet is providing instant payment transfer?" />
+
+                <TextView
+                    style="@style/black_text_style"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Answer :" />
+
+                <TextView
+                    style="@style/grey_600_text_style"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Yes! E Wallet is providing instant payment. Instant payment means the money transfer between the payer wallet and the payee wallet happens within seconds, instead of within hours or business days.
+
+This feature provides great benefits, such as allowing payments anytime and anywhere, making funds immediately available, and increasing the control of personal and business funds.
+
+In our cashless society, instant payments are more than a good feature. They are becoming inevitable." />
+
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/termsAndConditionsLayout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        android:layout_marginTop="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonBack">
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scrollbars="none"
+            android:layout_marginHorizontal="24dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/grey_600_text_style"
+                android:text="1.    As part of the E Wallet Services, you may from time to time request the execution of a Transaction by DFS using one of the then-available Payment Methods in accordance with this Agreement. DFS will use reasonably endeavors to complete the Transaction You request, always subject to \n\n(a) Your compliance with this Agreement, \n\n(b) the execution of the Transaction being compliant with applicable laws, and \n\n(c) the Payment Method You designate and the funds required to pay for the Transaction being available and authorized at the time the Transaction is processed. DFS shall issue electronic confirmation receipt to You to advise if a Transaction You request has been successfully completed or will alternatively inform you by electronic means if the Transaction has been rejected. A Transaction shall be considered successfully completed only on DFS issuing electronic confirmation receipt to You.
+
+\n\n2.    Each time You pay for a Transaction You request using PKR equivalent amount of stored value held in your Account (including Transactions for the purchase of Goods and Services and Transactions for redeeming stored value in your Account for PKR equivalent), you hereby irrevocably authorize and direct DFS to debit your Account by that amount immediately upon DFS confirming the successful completion of the Transaction
+
+\n\n3.    You hereby irrevocably authorize DFS to debit your Account by the amount of any then-applicable Charges upon the successful completion of each Transaction You request.
+
+\n\n4.    At its sole discretion, DFS may introduce new E Wallet Services or discontinue any existing E Wallet Services from time to time and at any time without notice
+
+\n\n5.    All Transactions from the Account must be authorized by You using the Security PIN Code or by such other methods that DFS may implement from time to time. For each Transaction with a Merchant, You may be required to present your proof of identity (such as a valid passport or an Emirates ID) in order to affect the Transaction, and the identification documents You present may be recorded by the Merchant.
+
+\n\n6.    Each Transaction will be issued with a unique transaction number that is included in the confirmation electronic receipt sent to You. This transaction number is used to track and identify all Transactions carried out on your Account and You will be required to provide such transaction number if you wish to query any Transaction on your Account."/>
+
+        </LinearLayout>
+
+        </ScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/helpLayout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        android:layout_marginTop="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonBack">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginHorizontal="24dp"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/black_text_style"
+                android:text="For any queries and complaints contact us by following methods..."/>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/black_text_style"
+                android:layout_marginTop="20dp"
+                android:text="Contact :"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/black_text_style"
+                android:layout_marginTop="10dp"
+                android:text="devhashmi00@gmail.com"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/black_text_style"
+                android:layout_marginTop="10dp"
+                android:text="+923457384958"/>
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

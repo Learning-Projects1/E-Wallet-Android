@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/wallet"
+        android:title="@string/wallet"
+        android:icon="@drawable/bottom_nav_wallet_drawable"/>
+
+    <item
+        android:id="@+id/transactions"
+        android:title="@string/transactions"
+        android:icon="@drawable/bottom_nav_transactions_drawable"/>
+
+    <item
+        android:id="@+id/scanQRCode"
+        android:title="@string/scan_qr_code"
+        android:icon="@drawable/bottom_nav_scan_qr_code_drawable"/>
+
+    <item
+        android:id="@+id/eChat"
+        android:title="@string/e_chat"
+        android:icon="@drawable/bottom_nav_e_chat_drawable"/>
+
+    <item
+        android:id="@+id/account"
+        android:title="@string/account"
+        android:icon="@drawable/bottom_nav_account_drawable"/>
+</menu>

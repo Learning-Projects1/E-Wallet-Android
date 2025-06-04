@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="dark_blue_700">#174F6E</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="blackish">#1F1F1F</color>
+    <color name="green">#5AB400</color>
+    <color name="online_green">#54E43D</color>
+    <color name="red">#C02026</color>
+    <color name="dark_blue">#1F6186</color>
+    <color name="blue">#FF2196F3</color>
+    <color name="dark_orange">#FC8D22</color>
+    <color name="dark_yellow">#E4AB00</color>
+    <color name="grey_400">#BAC3D2</color>
+    <color name="grey_100">#F7F9FC</color>
+    <color name="grey_200">#EEF2F8</color>
+    <color name="grey_600">#717E95</color>
+    <color name="grey_300">#DCE1EA</color>
+    <color name="grey_900">#293345</color>
+    <color name="grey_500">#94A0B4</color>
+    <color name="shimmer_color">#DCE1EA</color>
+    <color name="delete_message_background">#720A82C4</color>
+
+</resources>

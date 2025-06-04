@@ -1,0 +1,31 @@
+
+//////////////////////////////events to emit and types//////////////////////////////////////////////
+
+1) event name =  "sendMessage" , send json object of type SendMessage.class
+
+2) event name =  "delivered" , send json object of type Delivered.class
+
+3) event name =  "seen" , send json object of type Seen.class
+
+4) event name =  "delete_for_me" , send json object of type DeleteForMe.class
+
+5) event name =  "delete_for_every_one" , send json object of type DeleteForEveryOne.class
+
+6) event name =  "me_typing" , send json object of type MeTyping.class
+
+
+////////////////////////////events to receive and response types////////////////////////////////////
+
+1) event name =  "online" , list of strings that contains online user_ids (ArrayList<String>)
+
+2) event name =  "new_message" , json object of type NewMessage.class (NewMessage.class)
+
+3) event name =  "message_delivered" , return type is a message id as a string (String)
+
+4) event name =  "message_seen" , return type is a message id as a string (String)
+
+5) event name =  "deletedMessages" , return type is a list of message ids which are deleted (ArrayList<String>)
+
+6) event name = " typing" , return type is a room id as a string in which other user is typing (String)
+
+7) event name =  "chatRooms" , json object of type ChatRoomsModel.class (ChatRoomsModel.class)

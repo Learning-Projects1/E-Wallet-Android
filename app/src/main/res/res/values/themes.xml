@@ -1,0 +1,94 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.EWallet" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/dark_blue_700</item>
+        <item name="colorPrimaryVariant">@color/white</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/dark_blue_700</item>
+        <item name="colorSecondaryVariant">@color/dark_blue_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="transparent_status_bar_theme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/white</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- setActivity to full screen       -->
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+        <!-- Customize your theme here. -->
+
+    </style>
+
+    <style name="my5dpRoundButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="textAllCaps">false</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:background">@drawable/button_back_fill_grey_400</item>
+    </style>
+
+    <style name="darkBlueGradientButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="textAllCaps">false</item>
+        <item name="fontFamily">@font/cera_pro_regular</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/dark_blue_gradient_button_background</item>
+    </style>
+
+    <style name="orangeGradientButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="textAllCaps">false</item>
+        <item name="fontFamily">@font/cera_pro_regular</item>
+        <item name="android:textColor">@color/dark_blue</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/orange_gradient_button_background</item>
+    </style>
+
+    <style name="blackish_text_style" parent="Widget.AppCompat.TextView">
+        <item name="fontFamily">@font/cera_pro_regular</item>
+        <item name="android:textColor">@color/blackish</item>
+    </style>
+
+    <style name="black_text_style" parent="Widget.AppCompat.TextView">
+        <item name="fontFamily">@font/cera_pro_regular</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="bottom_nav_text_style" parent="Widget.AppCompat.TextView">
+        <item name="fontFamily">@font/cera_pro_regular</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="grey_600_text_style" parent="Widget.AppCompat.TextView">
+        <item name="fontFamily">@font/cera_pro_regular</item>
+        <item name="android:textColor">@color/grey_600</item>
+    </style>
+
+    <style name="dar_blue_text_style" parent="Widget.AppCompat.TextView">
+        <item name="fontFamily">@font/cera_pro_regular</item>
+        <item name="android:textColor">@color/dark_blue</item>
+    </style>
+    <style name="edit_text_style" parent="Widget.AppCompat.EditText">
+        <item name="fontFamily">@font/cera_pro_regular</item>
+        <item name="android:background">@drawable/edit_text_4dp_round_grey_100_background</item>
+        <item name="hintTextColor">#BAC3D2</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+</resources>
