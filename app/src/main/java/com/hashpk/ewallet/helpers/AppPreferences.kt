@@ -61,11 +61,11 @@ object AppPreferences {
 
 
         /**Saving checks*/
-        context.getSharedPreferences(Constants.eWalletPreferences, MODE_PRIVATE).edit().putBoolean(Constants.isProfileSetup, data?.checks?.profileSetup!!).apply()
-        context.getSharedPreferences(Constants.eWalletPreferences, MODE_PRIVATE).edit().putBoolean(Constants.isPhoneVerified, data.checks?.phoneVerfied!!).apply()
-        context.getSharedPreferences(Constants.eWalletPreferences, MODE_PRIVATE).edit().putBoolean(Constants.isEmailVerified, data.checks?.emailVerified!!).apply()
-        context.getSharedPreferences(Constants.eWalletPreferences, MODE_PRIVATE).edit().putBoolean(Constants.isWalletPinSetup, data.checks?.walletPinSetup!!).apply()
-        context.getSharedPreferences(Constants.eWalletPreferences, MODE_PRIVATE).edit().putBoolean(Constants.isCardLinked, data.checks?.cardLinked!!).apply()
+//        context.getSharedPreferences(Constants.eWalletPreferences, MODE_PRIVATE).edit().putBoolean(Constants.isProfileSetup, data?.checks?.profileSetup!!).apply()
+//        context.getSharedPreferences(Constants.eWalletPreferences, MODE_PRIVATE).edit().putBoolean(Constants.isPhoneVerified, data.checks?.phoneVerfied!!).apply()
+//        context.getSharedPreferences(Constants.eWalletPreferences, MODE_PRIVATE).edit().putBoolean(Constants.isEmailVerified, data.checks?.emailVerified!!).apply()
+//        context.getSharedPreferences(Constants.eWalletPreferences, MODE_PRIVATE).edit().putBoolean(Constants.isWalletPinSetup, data.checks?.walletPinSetup!!).apply()
+//        context.getSharedPreferences(Constants.eWalletPreferences, MODE_PRIVATE).edit().putBoolean(Constants.isCardLinked, data.checks?.cardLinked!!).apply()
     }
 
     fun clearLoginInfo(context: Context) {

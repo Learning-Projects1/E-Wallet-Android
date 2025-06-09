@@ -8,7 +8,7 @@ data class LoginResponseModel (
     @SerializedName("message"              ) var message            : String?  = null,
     @SerializedName("wrong_phone_password" ) var wrongPhonePassword : Boolean? = null,
     @SerializedName("emailVerified"        ) var emailVerified      : Boolean? = null,
-    @SerializedName("phoneVerfied"         ) var phoneVerified       : Boolean? = null,
+    @SerializedName("phoneVerified"         ) var phoneVerified       : Boolean? = null,
     @SerializedName("data"                 ) var data               : LoginResponseDataModel?    = LoginResponseDataModel()
 )
 
