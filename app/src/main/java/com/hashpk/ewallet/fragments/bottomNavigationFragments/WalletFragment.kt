@@ -135,6 +135,11 @@ class WalletFragment : Fragment() {
 
     private fun setTransactionsAndFavoritesData(data: GetHomeTransactionsAndFavoritesDataModel) {
         binding.apply{
+
+            if(!data.currentBalance.isNullOrEmpty()){
+                tvWalletBalance.text = data.currentBalance
+            }
+
             if (data.favourties.isNotEmpty()) {
                 favoritesRecView(data.favourties)
                 favoritesLayout.visibility = View.VISIBLE
