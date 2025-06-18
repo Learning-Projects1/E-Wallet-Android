@@ -2,6 +2,7 @@ package com.hashpk.ewallet.adapters.transactionsFragmentAdapters
 
 import android.annotation.SuppressLint
 import android.content.Intent
+import android.util.Log
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -80,7 +81,7 @@ class TransactionsAdapterForTransactionsFragment(
                 tvTransactionTag.setTextColor(ContextCompat.getColor(context,R.color.blue))
 
             }else if(model.transactionType == "wallet_transfer"){
-                if(AppPreferences.getUserID(context) == model.send_id) {
+                if(AppPreferences.getUserID(context) == model.senderId) {
                     tvTransactionTag.text = "Sent"
                     tvTransactionTag.background = ContextCompat.getDrawable(context, R.drawable.money_sent_tag_background)
                     tvTransactionTag.setTextColor(ContextCompat.getColor(context,R.color.red))
@@ -89,6 +90,8 @@ class TransactionsAdapterForTransactionsFragment(
                     tvTransactionTag.background = ContextCompat.getDrawable(context, R.drawable.money_received_tag_background)
                     tvTransactionTag.setTextColor(ContextCompat.getColor(context,R.color.green))
                 }
+
+                Log.d("2", "UserId: ${AppPreferences.getUserID(context)}, ${model.senderId}")
             }else{
                 tvTransactionTag.visibility = View.GONE
             }

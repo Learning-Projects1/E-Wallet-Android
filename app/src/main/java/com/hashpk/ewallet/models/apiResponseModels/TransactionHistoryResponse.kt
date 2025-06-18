@@ -15,8 +15,8 @@ data class TransactionHistoryDataModel(
     val detuctionDone: Boolean? = null,
     val note: String? = null,
     val profile: TransactionHistoryProfileModel? = null,
-    val receiver_id: String? = null,
-    val send_id: String? = null,
+    val receiverId: String? = null,
+    val senderId: String? = null,
     val transactionType: String? = null,
     val transaction_id: String? = null
 )
