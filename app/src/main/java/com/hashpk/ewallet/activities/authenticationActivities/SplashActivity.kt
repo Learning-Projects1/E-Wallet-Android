@@ -39,10 +39,10 @@ class SplashActivity : AppCompatActivity() {
                 finish()
             }else if(AppPreferences.isUserLoggedIn(this@SplashActivity)){
 
-                if(!(AppPreferences.isProfileSetUp(this@SplashActivity))){
+                if(/*!(AppPreferences.isProfileSetUp(this@SplashActivity))*/false){
                     startActivity(Intent(this@SplashActivity, AddProfileActivity::class.java))
                     finish()
-                }else if(!(AppPreferences.isWalletPinSetUp(this@SplashActivity))){
+                }else if(/*!(AppPreferences.isWalletPinSetUp(this@SplashActivity))*/false){
                     startActivity(Intent(this@SplashActivity, SetWalletPinActivity::class.java))
                     finish()
                 }else{

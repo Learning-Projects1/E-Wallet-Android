@@ -1,6 +1,7 @@
 package com.hashpk.ewallet.api
 
 import android.content.Context
+import android.util.Log
 import com.google.gson.GsonBuilder
 import com.hashpk.ewallet.helpers.AppPreferences
 import okhttp3.OkHttpClient

@@ -130,10 +130,10 @@ class LoginActivity : AppCompatActivity() {
                             /**Saving auth token in preferences*/
                             AppPreferences.setAuthToken(this@LoginActivity, "${response.headers().get("Auth_token")}")
 
-                            if(response.body()?.data?.checks?.profileSetup == false){
+                            if(/*response.body()?.data?.checks?.profileSetup ==*/ false){
                                 startActivity(Intent(this@LoginActivity, AddProfileActivity::class.java))
                                 finishAffinity()
-                            }else if(response.body()?.data?.checks?.walletPinSetup == false){
+                            }else if(/*response.body()?.data?.checks?.walletPinSetup ==*/ false){
                                 startActivity(Intent(this@LoginActivity, SetWalletPinActivity::class.java))
                                 finishAffinity()
                             }else{

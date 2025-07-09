@@ -12,14 +12,14 @@ class GetHomeTransactionsAndFavoritesResponse (
 data class GetHomeTransactionsAndFavoritesDataModel (
 
     @SerializedName("currentBalance" ) var currentBalance : String?                    = null,
-    @SerializedName("favourties"     ) var favourties     : ArrayList<GetHomeFavoritesModel>   = arrayListOf(),
+    @SerializedName("favourites"     ) var favourties     : ArrayList<GetHomeFavoritesModel>   = arrayListOf(),
     @SerializedName("transactions"   ) var transactions   : ArrayList<GetHomeTransactionsModel> = arrayListOf()
 
 )
 
 data class GetHomeFavoritesModel (
 
-    @SerializedName("user_id"      ) var userId       : String? = null,
+    @SerializedName("userId"      ) var userId       : String? = null,
     @SerializedName("firstName"    ) var firstName    : String? = null,
     @SerializedName("lastName"     ) var lastName     : String? = null,
     @SerializedName("email"        ) var email        : String? = null,
@@ -30,7 +30,7 @@ data class GetHomeFavoritesModel (
 
 data class GetHomeTransactionsAndFavoritesProfileModel (
 
-    @SerializedName("user_id"      ) var userId       : String? = null,
+    @SerializedName("userId"      ) var userId       : String? = null,
     @SerializedName("firstName"    ) var firstName    : String? = null,
     @SerializedName("lastName"     ) var lastName     : String? = null,
     @SerializedName("email"        ) var email        : String? = null,
@@ -41,9 +41,9 @@ data class GetHomeTransactionsAndFavoritesProfileModel (
 
 data class GetHomeTransactionsModel (
 
-    @SerializedName("transaction_id"  ) var transactionId   : String?  = null,
-    @SerializedName("send_id"         ) var sendId          : String?  = null,
-    @SerializedName("receiver_id"     ) var receiverId      : String?  = null,
+    @SerializedName("transactionId"  ) var transactionId   : String?  = null,
+    @SerializedName("senderId"         ) var sendId          : String?  = null,
+    @SerializedName("receiverId"     ) var receiverId      : String?  = null,
     @SerializedName("transactionType" ) var transactionType : String?  = null,
     @SerializedName("note"            ) var note            : String?  = null,
     @SerializedName("amount"          ) var amount          : String?     = null,

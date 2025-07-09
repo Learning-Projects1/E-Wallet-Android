@@ -61,7 +61,11 @@ class TransactionsAdapterForTransactionsFragment(
             }
 
             try{
-                Glide.with(context).load(model.profile?.profileImage).into(image)
+                Glide.with(context)
+                    .load(model.profile?.profileImage)
+                    .placeholder(R.color.grey_300)
+                    .error(R.color.grey_300)
+                    .into(image)
             }catch (e:Exception){}
 
             tvName.text = "${model.profile?.firstName ?: ""} ${model.profile?.lastName ?: ""}"
